@@ -1,0 +1,16 @@
+{
+	"name": "df-spotify-project0001",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "741807ad-1141-4ff8-a116-b6c7866a5e0d",
+		"tenantId": "f0e7211a-1c12-439d-9287-da04c3f188e4"
+	}
+}
