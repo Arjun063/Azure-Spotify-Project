@@ -327,9 +327,7 @@
 						"activity": "Forloop_Iteration",
 						"dependencyConditions": [
 							"Failed",
-							"Skipped",
-							"Succeeded",
-							"Completed"
+							"Succeeded"
 						]
 					}
 				],
